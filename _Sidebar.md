@@ -2,8 +2,15 @@
 | ----------- | ----------- |
 | US| ES       |
 
-
-* **[🏡 Home](https://github.com/GodotParadise/HealthComponent/wiki/Home)**
+## 👨‍🏫 Setting up
 * **[🔧 Installation](https://github.com/GodotParadise/HealthComponent/wiki/Installation)**
+* **[🚀 Getting Started](https://github.com/GodotParadise/HealthComponent/wiki/Getting-Started)**
 * **[💬 FAQ](https://github.com/GodotParadise/HealthComponent/wiki/FAQ)**
-* **[⚙️ Setting up](https://github.com/GodotParadise/HealthComponent/wiki/Getting-Started)** **(start here)**
+
+## 📝 Guide
+* **[⌨️ Parameters](https://github.com/GodotParadise/HealthComponent/wiki/Parameters)**
+* **[👥 Functionality](https://github.com/GodotParadise/HealthComponent/wiki/functionality)**
+* **[🧩 Extra](https://github.com/GodotParadise/HealthComponent/wiki/functionality)**
+
+## 👷 Developers
+* **[🤝 Contributions](https://github.com/GodotParadise/HealthComponent/wiki/Contributions)**
