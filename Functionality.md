@@ -1,4 +1,3 @@
-
 ## Taking damage
 To subtract a specific amount of health, you can effortlessly invoke the `damage()` function within the component. 
 This triggers the emission of a `health_changed` signal each time damage is inflicted. Moreover, the component constantly monitors if the current health has plummeted to zero, subsequently triggering a died signal.
