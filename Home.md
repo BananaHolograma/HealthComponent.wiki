@@ -1,0 +1,3 @@
+Welcome to **GodotParadiseHealthComponent** wiki. Wiki is an online help that covers many different subjects such as frequently asked questions, possible issues, usage, setting up, and many more. This is what you should follow if you want to learn how **GodotParadiseHealthComponent** works, especially how to install, configure, and use it.
+
+All wiki pages always apply to [latest release](https://github.com/GodotParadise/health-component/releases) only, unless stated otherwise (like "V4"). If you'd like to see a wiki page in given fixed point of time, use [revisions](https://github.com/GodotParadise/health-component/wiki/_history) that are available on top of each page and pick a date.
