@@ -56,3 +56,22 @@ Perform a manual check to ascertain if the entity has entered the death state. I
 
 var is_dead: bool = health_component.check_is_death()
 ```
+# Percentage of actual health
+If you intend to exhibit a health bar UI, you can access the health percentage format through the `get_health_percent()` function. This function returns a dictionary structured as follows:
+```py
+# For instance, if 80% of the maximum health represents the current health:
+
+{
+   "current_health_percentage": 0.8,
+   "overflow_health_percentage": 0.0,
+   "overflow_health": 0
+}
+
+# Similarly, considering a maximum health of 100, a health overflow percentage of 20.0, and a current health of 120:
+
+{ "current_health_percentage": 1.0,
+   "overflow_health_percentage": 0.2,
+   "overflow_health": 20
+}
+```
+This information can aid in accurately representing the health status and overflow in a visual health bar.
