@@ -9,7 +9,7 @@
 
 To ensure a smooth and collaborative contribution process, please review our [contribution guidelines](https://github.com/godotparadise/health-component/blob/master/CONTRIBUTING.md) before getting started. These guidelines outline the standards and expectations we uphold in this project.
 
-**Code of Conduct:** We strictly adhere to the Godot code of conduct in this project. As a contributor, it is important to respect and follow this code to maintain a positive and inclusive community.
+**Code of Conduct:** We strictly adhere to the [Godot code of conduct](https://godotengine.org/code-of-conduct/) in this project. As a contributor, it is important to respect and follow this code to maintain a positive and inclusive community.
 
 - - -
 
