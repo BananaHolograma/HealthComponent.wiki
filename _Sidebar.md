@@ -2,16 +2,16 @@
 | ----------- | ----------- |
 | US| ES       |
 
-## 👨‍🏫 Setting up
-* **[🔧 Installation](https://github.com/GodotParadise/HealthComponent/wiki/Installation)**
-* **[🚀 Getting Started](https://github.com/GodotParadise/HealthComponent/wiki/Getting-Started)**
-* **[💬 FAQ](https://github.com/GodotParadise/HealthComponent/wiki/FAQ)**
+## 👨‍🏫 Configuracion
+* **[🔧 Instalación](https://github.com/GodotParadise/HealthComponent/wiki/Installation-es-ES)**
+* **[🚀 Como empezar](https://github.com/GodotParadise/HealthComponent/wiki/Getting-Started-es-ES)**
+* **[💬 FAQ](https://github.com/GodotParadise/HealthComponent/wiki/FAQ-es-ES)**
 
-## 📝 Guide
-* **[⌨️ Parameters](https://github.com/GodotParadise/HealthComponent/wiki/Parameters)**
-* **[👥 Functionality](https://github.com/GodotParadise/HealthComponent/wiki/functionality)**
-* **[🧩 Extra](https://github.com/GodotParadise/HealthComponent/wiki/functionality)**
-* **[🕶 Examples](https://github.com/GodotParadise/HealthComponent/wiki/examples)**
+## 📝 Guia de uso
+* **[⌨️ Parametros](https://github.com/GodotParadise/HealthComponent/wiki/Parameters-es-ES)**
+* **[👥 Funcionalidad](https://github.com/GodotParadise/HealthComponent/wiki/functionality-es-ES)**
+* **[🧩 Extra](https://github.com/GodotParadise/HealthComponent/wiki/extra-es-ES)**
+* **[🕶 Ejemplos](https://github.com/GodotParadise/HealthComponent/wiki/examples-es-ES)**
 
-## 👷 Developers
-* **[🤝 Contributions](https://github.com/GodotParadise/HealthComponent/wiki/Contributions)**
+## 👷 Desarrolladores
+* **[🤝 Contribuciones](https://github.com/GodotParadise/HealthComponent/wiki/Contributions-es-ES)**
